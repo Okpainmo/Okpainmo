@@ -14,7 +14,7 @@ Wish to reach me? You can [find all my contact info here](https://okpainmo.githu
 
 ---
 
-## Recommended Reads From My [Blog](https://okpainmo.github.io/blog): 
+### Recommended Reads From My [Blog](https://okpainmo.github.io/blog): 
 
 - [Memory Management: Rust Vs The Rest](https://okpainmo.github.io/blog/categories/backend-development/memory-management-rust-vs-the-rest)
 
