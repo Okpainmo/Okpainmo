@@ -8,7 +8,7 @@ I excel and specialize in leading teams - spearheading the delivery of world-cla
 
 For now, I mainly work as a fractional Chief Technology Officer - leading engineering across my startup ventures while seeking out my next 'big' challenge in a new role.
 
-**Tools I work with**: Typescript/NodeJs/ReactJs/NextJs/React Native, Solidity(Ethereum/EVM), Rust, Python/Django, AWS, Docker, Kubernetes, and a WHOLE lot more.
+**Tools I work with**:  Rust, Solidity(Ethereum/EVM), Typescript/NodeJs/ReactJs/NextJs/React Native, Python/Django, AWS, Docker, Kubernetes, and a WHOLE lot more.
 
 Wish to reach me? You can [find all my contact info here](https://okpainmo.github.io/).
 
