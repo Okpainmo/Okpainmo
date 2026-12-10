@@ -1,18 +1,30 @@
 <h1>Hi There 👋!, Nice to meet you</h1>
 
-I am a versatile senior software engineer specializing in full-stack engineering and blockchain development. 
+I’m Andrew Okpainmo.
 
-I excel in taking ownership, and spear-heading the development(from ground up - including Cloud Engineering and DevOps) of scalable, high-quality software across web, mobile, and blockchain platforms.
+A senior software engineer with deep experience owning systems end-to-end - from architecture and full-stack development to cloud operations and product leadership.
 
-I've led multiple on teams, both in engineering and management, and I'm currently Founder/Agency-Lead and CTO at Zed Labs.
+I excel and specialize in leading teams - spearheading the delivery of world-class software from ideation to architecture and design-direction, full-stack development, deployments(cloud/DevOps), and product leadership.
 
-- Tools I'm familiar with: Typescript/NodeJs/ReactJs/NextJs/React Native, Solidity(Ethereum/EVM), Rust(plus Solana) and Python/Django, AWS, Docker, Kubernetes, and a WHOLE lot more.
+For now, I mainly work as a fractional Chief Technology Officer - leading engineering across my startup ventures while seeking out my next 'big' challenge in a new role.
 
-## Connect with me
+**Tools I work with**: Typescript/NodeJs/ReactJs/NextJs/React Native, Solidity(Ethereum/EVM), Rust, Python/Django, AWS, Docker, Kubernetes, and a WHOLE lot more.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/okpainmo-andrew/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/AJ_Okpainmo)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@andrew_okpainmo)
-[![Email Me](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:okpainmoandrew@gmail.com)
+Wish to reach me? You can [find all my contact info here](https://okpainmo.github.io/).
 
+---
+
+## Recommended Reads From My [Blog](https://okpainmo.github.io/blog): 
+
+- [Memory Management: Rust Vs The Rest](https://okpainmo.github.io/blog/categories/backend-development/memory-management-rust-vs-the-rest)
+
+- [Mastering Self-Learning Will Make You An Awesome(Fearless) Software Engineer](https://okpainmo.github.io/blog/categories/engineering-leadership/mastering-self-learning-will-make-you-an-awesome-fearless-software-engineer)
+
+- [How We Built The 'King Of Pi Mall' Blockchain E-Commerce Project](https://okpainmo.github.io/blog/categories/project-stories/how-we-built-the-king-of-pi-mall-blockchain-ecommerce-project)
+
+- [Understanding How Public Key SSH Authentication Actually Works](https://okpainmo.github.io/blog/categories/cloud-and-devops/understanding-how-public-key-ssh-authentication-actually-works)
+
+---
+  
+![Profile Views](https://komarev.com/ghpvc/?username=Okpainmo&color=blue&style=flat)
 
